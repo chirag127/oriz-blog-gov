@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#171717"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#222222" stroke="#3a3a3a" stroke-width="2"/>
+  <rect x="112" y="118" width="96" height="40" rx="8" fill="#fafafa"/>
+  <text x="160" y="145" fill="#171717" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" text-anchor="middle">GOV</text>
+  <text x="112" y="246" fill="#fafafa" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="700">Government, Law &amp; NRI Life</text>
+  <text x="112" y="316" fill="#d4d4d4" font-family="system-ui, -apple-system, sans-serif" font-size="28">Verified Indian guides on IDs, schemes, RTI, consumer rights,</text>
+  <text x="112" y="356" fill="#d4d4d4" font-family="system-ui, -apple-system, sans-serif" font-size="28">everyday law, study abroad, visas and NRI compliance.</text>
+  <text x="112" y="498" fill="#a3a3a3" font-family="system-ui, -apple-system, sans-serif" font-size="24">oriz.in/blog/gov/</text>
+</svg>
