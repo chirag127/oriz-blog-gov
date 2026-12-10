@@ -1,0 +1,363 @@
+---
+title: "Indian identity documents explained: Aadhaar, PAN, passport, voter ID, DigiLocker and what each one proves"
+description: "A complete guide to India's identity stack in 2026: what Aadhaar, PAN, passport, voter ID, driving licence and birth certificates each prove, how to get and update them, current fees, linking rules, DigiLocker, and how India compares with the US, UK and EU."
+slug: "aadhaar-pan-passport-voter-id-identity-documents-guide-india"
+hub: "gov"
+category: "ids-documents"
+subcategory: "aadhaar"
+tags:
+  - aadhaar
+  - pan
+  - passport
+  - voter-id
+  - digilocker
+  - identity-documents
+  - kyc
+  - birth-certificate
+type: "pillar"
+tldr: "India has no single national ID card. Aadhaar proves identity and address but is not proof of citizenship or, for most purposes, date of birth. PAN is your tax identity and must be linked to Aadhaar or it becomes inoperative. The passport is the strongest single document: it proves identity, address, date of birth and citizenship. The voter ID (EPIC) proves you are on the electoral roll. Keep a birth certificate for children born on or after 1 October 2023, because it is now the only accepted date-of-birth proof for their passport. Store verified copies in DigiLocker, which are legally valid as originals."
+author: "Chirag Singhal"
+published: "2026-12-11"
+updated: "2026-12-11"
+sources:
+  - "https://uidai.gov.in"
+  - "https://myaadhaar.uidai.gov.in"
+  - "https://www.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf"
+  - "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar"
+  - "https://www.passportindia.gov.in/psp/onlineHtml/feeDocument"
+  - "https://www.passportindia.gov.in"
+  - "https://voters.eci.gov.in"
+  - "https://www.digilocker.gov.in"
+  - "https://egazette.gov.in"
+  - "https://parivahan.gov.in"
+  - "https://crsorgi.gov.in"
+  - "https://www.indiacode.nic.in/handle/123456789/19020"
+ymyl: true
+sensitive: false
+lastChecked: "2026-12-11"
+---
+
+<Callout type="warning" title="General information, not legal advice">
+This guide explains Indian identity documents for general awareness. It is not legal advice. Fees, deadlines and accepted-document lists change by notification. Every rule here was last checked on **11 December 2026**. Always confirm on the official portal linked in each section before you pay or submit anything.
+</Callout>
+
+## In short
+
+India does not issue one national identity card. Instead, each document was created by a different law for a different job. Most confusion, and most rejected applications, come from using a document for a job it was not designed to do.
+
+| Document | Issued by | Main law | What it proves well | What it does not prove |
+| --- | --- | --- | --- | --- |
+| Aadhaar | UIDAI | Aadhaar Act, 2016 | Identity, address, residence in India | Citizenship; date of birth for most purposes |
+| PAN | Income Tax Department | Income-tax Act, 2025 | Tax identity | Address; citizenship |
+| Passport | Ministry of External Affairs | Passports Act, 1967 | Identity, address, date of birth, citizenship | Nothing major; it is the strongest single document |
+| Voter ID (EPIC) | Election Commission of India | Representation of the People Act, 1950 | Identity, entry on the electoral roll | Date of birth (for most uses) |
+| Driving licence | State transport department | Motor Vehicles Act, 1988 | Identity, date of birth, right to drive | Citizenship |
+| Birth certificate | Local registrar | Registration of Births and Deaths Act, 1969 | Date and place of birth | Current address |
+
+If you remember only one thing: **the passport is the only common document that proves citizenship as well as identity**. Aadhaar is proof of residence, and the Aadhaar Act itself says it is not proof of citizenship or domicile.
+
+This pillar guide gives the overview. Each document has a deeper guide:
+
+- [PAN-Aadhaar linking, inoperative PAN and the Rs 1,000 fee](/blog/pan-aadhaar-link-inoperative-pan-fix-guide-india/)
+- [Passport application, fees, Tatkaal and police verification](/blog/indian-passport-apply-renew-fees-tatkaal-guide/)
+- [Voter ID: Form 6, Form 8, e-EPIC and checking your name](/blog/voter-id-epic-form-6-form-8-e-epic-guide-india/)
+- [Name change by gazette notification and affidavit](/blog/name-change-gazette-notification-affidavit-guide-india/)
+- [Verified government portals directory](/blog/official-indian-government-portals-verified-directory/)
+
+## Glossary
+
+- **UIDAI**: Unique Identification Authority of India, the body that issues Aadhaar.
+- **EPIC**: Electors Photo Identity Card, the formal name of the voter ID.
+- **e-KYC**: Electronic know-your-customer check, usually by Aadhaar OTP or biometrics.
+- **Proof of Identity (PoI), Proof of Address (PoA), Proof of Date of Birth (DoB)**: the three things almost every form asks for. One document can cover one, two or all three.
+- **DigiLocker**: the government's document wallet, run under the IT Act, where issued documents carry legal validity.
+- **Gazette notification**: a public notice in the official Gazette of India or a state gazette, used for name changes.
+
+## Why India uses many documents instead of one
+
+Different laws came at different times. PAN dates from the 1970s for tax. The passport law is from 1967. The voter ID started in 1993. Aadhaar enrolment began in 2010 and got its own law in 2016. Each kept its own database and its own officials.
+
+Over time the government has tied them together. PAN must be linked to Aadhaar. Voter rolls can be voluntarily linked to Aadhaar through Form 6B. Bank and mutual fund KYC accept Aadhaar e-KYC. DigiLocker pulls verified copies of most of them into one place. But they still remain separate documents, and each office still has its own list of what it accepts.
+
+```mermaid
+flowchart LR
+    B[Birth certificate] --> A[Aadhaar]
+    B --> P[Passport]
+    A --> PAN[PAN]
+    A --> V[Voter ID via Form 6B, voluntary]
+    A --> K[Bank, mutual fund and SIM e-KYC]
+    PAN --> T[Income tax, bank deposits over limits, demat]
+    P --> C[Citizenship proof, travel, OCI and visa work]
+    A --> D[DigiLocker sign-in]
+    D --> E[Verified copies of PAN, DL, RC, marks sheets]
+```
+
+## Aadhaar
+
+### What Aadhaar is
+
+Aadhaar is a 12-digit number linked to your demographic details (name, date of birth, gender, address) and your biometrics (ten fingerprints, two iris scans and a face photo). Any resident of India can get one. "Resident" under the Aadhaar Act means a person who has lived in India for 182 days or more in the 12 months before applying. Indian citizens holding a valid Indian passport can enrol without meeting the 182-day rule, which helps NRIs [LIKELY: per UIDAI's NRI enrolment FAQs].
+
+### What Aadhaar proves and does not prove
+
+- It proves identity and address for most government and private KYC.
+- It does **not** prove citizenship. Section 9 of the Aadhaar Act says so directly.
+- For date of birth, many authorities do not accept Aadhaar on its own. The 2026 income-tax rules on PAN applications, for example, accept Aadhaar for identity and address but list separate documents for date of birth [LIKELY]. The Supreme Court has also said Aadhaar is not conclusive proof of age in compensation cases [LIKELY].
+- For cross-border travel to Nepal and Bhutan, immigration counters accept only a passport or voter ID for adult Indians, not Aadhaar [LIKELY].
+
+### Getting Aadhaar
+
+1. Book an appointment on [myaadhaar.uidai.gov.in](https://myaadhaar.uidai.gov.in) or walk into an Aadhaar Seva Kendra, bank branch or post office enrolment centre.
+2. Carry original documents for identity, address and date of birth from the UIDAI list.
+3. Give biometrics. Children under 5 get a "Baal Aadhaar" without fingerprints, linked to a parent's Aadhaar.
+4. Download e-Aadhaar once it is generated. Enrolment itself is free.
+
+### Updating Aadhaar and the fees
+
+| Update | Fee at a centre | Online |
+| --- | --- | --- |
+| Demographic update (name, address, date of birth, gender, mobile, email) | Rs 75 | Address and document updates on myAadhaar |
+| Biometric update | Rs 125 | Not possible online |
+| Document update (refresh your PoI and PoA) | Rs 75 | Free on myAadhaar till 14 June 2027 [LIKELY] |
+| Mandatory biometric update for children at ages 5 to 7 and 15 to 17 | Free | Not possible online |
+
+Source: UIDAI resident handout on enrolment and update charges [LIKELY: figures from the UIDAI PDF linked in sources; recheck before visiting].
+
+Limits that catch people out:
+
+- **Name** can be changed only twice in a lifetime through the normal process.
+- **Date of birth** can be changed only once.
+- **Gender** can be changed only once.
+- Beyond these limits you must go through a UIDAI regional office exception process [LIKELY].
+- A large name change, such as after marriage or by choice, may need a gazette notification. See the [name change guide](/blog/name-change-gazette-notification-affidavit-guide-india/).
+
+### Keeping Aadhaar safe
+
+- Use the **masked Aadhaar** (only the last four digits show) whenever a private party asks for a copy.
+- **Lock your biometrics** on myAadhaar or the mAadhaar app. Unlock for a few minutes only when you need to authenticate.
+- Check your **authentication history** on myAadhaar every few months. Unknown entries are an early fraud signal.
+- Use a **Virtual ID** (a 16-digit temporary number) in place of the real number where accepted.
+- Aadhaar-enabled payment fraud usually needs a cloned fingerprint. A biometric lock blocks that route.
+
+<Callout type="info" title="Offline verification is safer than photocopies">
+UIDAI supports QR-code and offline XML verification. A hotel, landlord or employer can verify a signed QR code from your Aadhaar without keeping a photocopy. Ask for this instead of handing over a full copy. Newer UIDAI apps also support face authentication [LIKELY].
+</Callout>
+
+## PAN
+
+### What PAN is
+
+The Permanent Account Number is a 10-character code (five letters, four digits, one letter) issued by the Income Tax Department. The fourth letter shows the holder type: P for a person, C for a company, H for a Hindu undivided family, F for a firm, T for a trust.
+
+You need PAN for filing a tax return, for most bank deposits and cash transactions above set limits, for buying or selling property above set values, for demat accounts and mutual funds, and for most salary jobs.
+
+### Getting PAN
+
+- **Instant e-PAN**: free, on the income tax e-filing portal, using Aadhaar OTP. It is a PDF with the same legal validity as the card. Available to individuals with an Aadhaar-linked mobile number who do not already have a PAN.
+- **Physical card**: apply through Protean (formerly NSDL) or UTIITSL. A small fee applies.
+- The government's PAN 2.0 project moves PAN services onto one platform and adds an enhanced QR code to cards. Existing PANs stay valid; you do not need to reapply [LIKELY].
+
+### Linking PAN with Aadhaar
+
+This is the single most common PAN problem. If your PAN is not linked to Aadhaar by the due date, it becomes **inoperative**. You can still link it later after paying a fee of Rs 1,000. People whose PAN was allotted using an Aadhaar enrolment ID had until 31 December 2025 to complete the link, and unlinked PANs became inoperative from 1 January 2026 [LIKELY].
+
+An inoperative PAN means higher TDS and TCS, no refunds, and trouble with banks and brokers. The [PAN-Aadhaar fix guide](/blog/pan-aadhaar-link-inoperative-pan-fix-guide-india/) has the step-by-step process.
+
+### One person, one PAN
+
+Holding two PANs is an offence with a penalty of Rs 10,000 under the old Act, carried into the new Act [LIKELY]. If you were issued a second PAN by mistake, surrender it through the PAN change request form.
+
+<ToolLink app="money" tool="income-tax" label="Estimate your income tax under the Income-tax Act 2025 regimes" />
+
+## Passport
+
+### Why the passport matters most
+
+The passport proves identity, address (at the time of issue), date of birth and Indian citizenship in one document. It is the document the rest of the world uses to recognise you. It is also the base document for OCI, visas, foreign bank accounts and most work abroad.
+
+India issued about **1.46 crore passports in 2024**, according to a Ministry of External Affairs reply in the Lok Sabha [LIKELY].
+
+### Types of passport
+
+| Type | Cover colour | For |
+| --- | --- | --- |
+| Ordinary | Blue (navy) | All citizens |
+| Official | White | Government officials on official travel |
+| Diplomatic | Maroon | Diplomats and some senior officials |
+| e-passport | Same colours, with a chip symbol on the cover | Being rolled out at Passport Seva Kendras since 2024 [LIKELY] |
+
+### Fees (from 1 July 2026)
+
+| Service | Normal | Tatkaal |
+| --- | --- | --- |
+| Fresh or reissue, 36 pages, 10-year validity | Rs 2,500 | Rs 5,000 (Rs 2,500 extra) |
+| Fresh or reissue, 60 pages, 10-year validity | Rs 3,500 | Rs 6,000 (Rs 2,500 extra) |
+
+Source: Passport Seva fee page and MEA fee revision notices [LIKELY: fees were revised from 1 July 2026; check the official fee calculator before paying].
+
+<Chart
+  type="bar"
+  title="Indian passport fees from 1 July 2026 (Rs)"
+  xKey="booklet"
+  series={[
+    { key: "normal", label: "Normal" },
+    { key: "tatkaal", label: "Tatkaal total" }
+  ]}
+  data={[
+    { booklet: "36 pages", normal: 2500, tatkaal: 5000 },
+    { booklet: "60 pages", normal: 3500, tatkaal: 6000 }
+  ]}
+  source="Passport Seva fee structure page (passportindia.gov.in), checked 11 December 2026 [LIKELY]"
+/>
+
+### Date of birth proof for children born from 1 October 2023
+
+The Passports (Amendment) Rules, 2025 made the **birth certificate** issued by the registrar of births and deaths the only accepted date-of-birth proof for applicants born on or after 1 October 2023 [LIKELY]. That date is when the amended Registration of Births and Deaths Act made the digital birth certificate a single document for many purposes. For people born earlier, other documents such as a school leaving certificate, PAN card or driving licence still work.
+
+So if you have a young child, get the birth certificate early from your municipal body or the Civil Registration System portal at [crsorgi.gov.in](https://crsorgi.gov.in).
+
+The full process is in the [passport guide](/blog/indian-passport-apply-renew-fees-tatkaal-guide/).
+
+<ToolLink app="images" tool="compress" label="Resize and compress passport and visa photos to exact KB limits on your device" />
+
+## Voter ID (EPIC)
+
+The voter ID shows that your name is on the electoral roll of a constituency. You can vote only if your name is on the roll; the card alone is not enough, and you can vote without the card if your name is on the roll and you carry another approved ID.
+
+Key forms on the [voters.eci.gov.in](https://voters.eci.gov.in) portal:
+
+| Form | Use |
+| --- | --- |
+| Form 6 | New voter registration, or shifting to another constituency |
+| Form 6A | Overseas (NRI) elector registration |
+| Form 6B | Voluntary linking of Aadhaar with your voter entry |
+| Form 7 | Objection to an entry, or deletion (for example after a death) |
+| Form 8 | Correction, shifting within a constituency, replacement card, marking a person with disability |
+
+You can download an **e-EPIC** PDF once your mobile number is linked. Citizens turning 18 can apply in advance, because the roll now has four qualifying dates each year (1 January, 1 April, 1 July and 1 October) [LIKELY]. In 2025 and 2026 the Election Commission ran Special Intensive Revisions of the rolls in several states, which asked many voters to submit enumeration forms and documents again [LIKELY]. See the [voter ID guide](/blog/voter-id-epic-form-6-form-8-e-epic-guide-india/).
+
+## Driving licence and vehicle papers
+
+A driving licence is issued by the state transport authority under the Motor Vehicles Act, 1988. It proves identity and date of birth, and most KYC rules accept it for address too. Apply for a learner's licence and then a permanent licence on [parivahan.gov.in](https://parivahan.gov.in) (Sarathi). A licence or registration certificate in **DigiLocker or mParivahan** is legally valid during a traffic check, under a 2018 Ministry of Road Transport advisory [LIKELY].
+
+## Birth, death, marriage and other certificates
+
+- **Birth and death certificates**: the Registration of Births and Deaths (Amendment) Act, 2023 created a national digital database and made the birth certificate a single proof of date of birth for school admission, driving licence, voter roll, marriage registration, government jobs and passports for those born after it came into force on 1 October 2023 [LIKELY].
+- **Marriage certificate**: issued under the Hindu Marriage Act, 1955 rules or the Special Marriage Act, 1954, by the state registrar. Needed for spouse visas, name change and joint loans.
+- **Caste, income and domicile certificates**: issued by state revenue departments (tehsildar or SDM), usually through the state e-district portal.
+- **Legal heir and succession certificates**: needed after a death. See the [wills and succession guide](/blog/wills-succession-certificate-legal-heir-india-guide/).
+
+## DigiLocker: making copies count as originals
+
+DigiLocker is a free government wallet. Documents pulled into it from the issuer (a "verified" or "issued" document) are treated as legally equal to physical originals under the Information Technology (Preservation and Retention of Information by Intermediaries Providing Digital Locker Facilities) Rules, 2016 [LIKELY].
+
+What you can pull in:
+
+- Aadhaar (e-Aadhaar)
+- PAN (verified copy)
+- Driving licence and vehicle RC
+- CBSE and many state board mark sheets and certificates
+- Some university degrees through the National Academic Depository
+- Insurance policies from several insurers
+- Ration cards and some state certificates
+
+Tips:
+
+- Sign up at [digilocker.gov.in](https://www.digilocker.gov.in) with Aadhaar so documents match your Aadhaar name.
+- Use **"Share"** to send a time-limited link instead of a scan.
+- An uploaded scan is only a self-attested copy. It does not carry the same legal weight as an issued document.
+- UMANG and DigiLocker work together; UMANG gives access to many central services such as EPFO and PM-KISAN from one app.
+
+## Which document to use where
+
+| Task | Usually accepted | Watch out for |
+| --- | --- | --- |
+| Opening a bank account | Aadhaar e-KYC plus PAN | Aadhaar is optional by law for banks; passport, voter ID, driving licence or NREGA job card also count as "officially valid documents" under RBI KYC rules |
+| Mobile SIM | Aadhaar e-KYC | Never give a photocopy to a street vendor |
+| Mutual fund and demat | PAN plus Aadhaar e-KYC | PAN must be operative |
+| Passport | Birth certificate or other DoB proof, address proof, Aadhaar | Birth certificate only for those born on or after 1 October 2023 |
+| Income tax return | PAN, Aadhaar for e-verification | Inoperative PAN blocks refunds |
+| Rental agreement police verification | Aadhaar, passport or voter ID | Use masked Aadhaar where possible |
+| Travel to Nepal or Bhutan | Passport or voter ID | Aadhaar not accepted at immigration [LIKELY] |
+| Domestic flights | Any government photo ID, DigiYatra with Aadhaar | Original or DigiLocker copy |
+| Visa applications | Passport | Name must match across all documents |
+
+### The name and date mismatch problem
+
+Most rejections come from small mismatches: "Kumar" in one place and "K." in another, or a date of birth that differs by a day between Aadhaar and PAN. Fix the base document first, then the others:
+
+1. Decide on one correct spelling and date, backed by your birth certificate or Class 10 certificate.
+2. Update Aadhaar first, since most other systems now verify against it.
+3. Update PAN through the PAN correction form (it pulls from Aadhaar when you use Aadhaar e-KYC).
+4. Update the passport at reissue.
+5. Update voter ID with Form 8.
+6. Update your bank, insurer, EPFO and demat records last.
+
+## Lost or stolen documents
+
+| Document | First step | Then |
+| --- | --- | --- |
+| Aadhaar | Lock biometrics on myAadhaar | Download e-Aadhaar or order a PVC card |
+| PAN | Download e-PAN from the income tax portal | Order a reprint if you need a card |
+| Passport | File a police complaint (an e-FIR or lost-article report is enough in many states) | Apply for reissue with the police report on Passport Seva |
+| Voter ID | Download e-EPIC | Apply for a replacement card through Form 8 |
+| Driving licence | Report loss to police | Apply for a duplicate on Sarathi |
+
+If you suspect misuse, follow the [cyber fraud playbook](/blog/cyber-fraud-scam-defence-1930-guide-india/): call 1930 and file on cybercrime.gov.in.
+
+## Children and identity documents
+
+- Get the **birth certificate** within 21 days of birth; late registration needs extra steps and, after a year, an order from a magistrate or the authorised officer.
+- Get **Baal Aadhaar** for a child under 5; then do the free biometric update at 5 and again at 15.
+- A child's **passport** needs both parents' consent (Annexure D) or a court order if parents are separated.
+- A **PAN** for a minor is possible for investments; it is reissued with a photo and signature when the child turns 18.
+
+## Senior citizens and identity documents
+
+- Older Indians often have no birth certificate. Accepted alternatives for date of birth include a pension payment order, an election photo ID card with the date, an LIC policy bond and a school certificate, depending on the office [LIKELY].
+- For pensioners, the **Jeevan Pramaan** digital life certificate uses Aadhaar face authentication. It can be given from home through the face-authentication app.
+- If fingerprints have worn out, ask for iris or face authentication instead. UIDAI rules allow alternatives.
+
+## India vs the world
+
+| Country | National ID | Citizenship proof | Tax ID | Notes |
+| --- | --- | --- | --- | --- |
+| **India** | Aadhaar (residents, not citizens) | Passport; birth certificate plus parents' citizenship | PAN | Many separate documents; DigiLocker ties them together |
+| **United States** | None at federal level; state driver's licence or REAL ID | US passport or birth certificate | Social Security Number | REAL ID needed for domestic flights since May 2025 [LIKELY] |
+| **United Kingdom** | None; plans for a digital ID were announced in 2025 [LIKELY] | UK passport or naturalisation certificate | National Insurance number | Driving licence used as everyday photo ID |
+| **European Union** | National ID card in most member states | National ID card or passport | National tax number | ID cards double as travel documents inside the EU |
+| **UAE** | Emirates ID (residents) | Passport | Emirates ID used for most purposes | One card for residency, health and banking |
+
+India's model is unusual. Aadhaar covers far more people than most national ID schemes (well over 130 crore numbers issued [LIKELY]), but it is deliberately not a citizenship document. In much of Europe one national ID card does what India splits across Aadhaar, the passport and the voter ID.
+
+## Common myths
+
+- **"Aadhaar is compulsory for everything."** No. The Supreme Court's 2018 Puttaswamy judgment upheld Aadhaar for subsidies and PAN linking, but struck down mandatory linking for bank accounts and mobile SIMs. Banks may ask for it, but must accept other officially valid documents.
+- **"Aadhaar proves I am Indian."** No. It proves residence. Use a passport or birth certificate plus parents' documents.
+- **"An expired passport is useless."** No. It still proves identity and citizenship for many offices, and you need it to apply for reissue.
+- **"I need an agent to get a PAN or passport."** No. Both are available directly on official portals. Agents and lookalike websites often charge extra for free services. Check the [verified portals list](/blog/official-indian-government-portals-verified-directory/).
+- **"A photo of my Aadhaar on WhatsApp is fine."** It is risky. Share a masked copy or use offline QR verification.
+
+## A one-hour identity audit for your family
+
+Do this once a year:
+
+1. Check that PAN and Aadhaar are linked for every adult on the income tax portal.
+2. Check passport expiry dates. Many countries need six months of validity left.
+3. Search your name on the electoral roll at voters.eci.gov.in.
+4. Lock Aadhaar biometrics for every family member, including parents.
+5. Pull verified copies into DigiLocker for each person.
+6. Make one folder (paper and encrypted digital) with birth, marriage and education certificates.
+7. Note which documents show different spellings, and fix the base document first.
+
+<ToolLink app="documents" tool="merge-pdf" label="Merge scanned certificates into one PDF on your device for your family document folder" />
+
+## Related guides on oriz.in
+
+- [PAN-Aadhaar linking and inoperative PAN](/blog/pan-aadhaar-link-inoperative-pan-fix-guide-india/)
+- [Passport application, renewal and Tatkaal](/blog/indian-passport-apply-renew-fees-tatkaal-guide/)
+- [Voter ID forms and e-EPIC](/blog/voter-id-epic-form-6-form-8-e-epic-guide-india/)
+- [Name change by gazette notification](/blog/name-change-gazette-notification-affidavit-guide-india/)
+- [Verified government portals directory](/blog/official-indian-government-portals-verified-directory/)
+- [Government schemes and how to check eligibility](/blog/government-schemes-india-eligibility-dbt-myscheme-guide/)
+- [Visas, study abroad and NRI life](/blog/visas-study-abroad-nri-life-guide-for-indians/)
