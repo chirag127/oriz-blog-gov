@@ -72,15 +72,15 @@ PIB reported that Vay Vandana card enrolment crossed **25 lakh** within weeks of
 
 ```mermaid
 flowchart TD
-    A[Open beneficiary.nha.gov.in or the Ayushman app] --> B[Log in with mobile OTP]
-    B --> C[Search by state and Aadhaar, ration card or family ID]
-    C --> D{Name found?}
-    D -- Yes --> E[Complete Aadhaar e-KYC with OTP or face authentication]
-    E --> F[Card approved by the state health agency]
-    F --> G[Download Ayushman card PDF]
-    D -- No and age 70+ --> H[Choose Vay Vandana enrolment with Aadhaar]
+    A["Open beneficiary.nha.gov.in or the Ayushman app"] --> B["Log in with mobile OTP"]
+    B --> C["Search by state and Aadhaar, ration card or family ID"]
+    C --> D{"Name found?"}
+    D -- Yes --> E["Complete Aadhaar e-KYC with OTP or face authentication"]
+    E --> F["Card approved by the state health agency"]
+    F --> G["Download Ayushman card PDF"]
+    D -- No and age 70+ --> H["Choose Vay Vandana enrolment with Aadhaar"]
     H --> E
-    D -- No and under 70 --> I[Check your state scheme and the ration-card route at a CSC or hospital Ayushman desk]
+    D -- No and under 70 --> I["Check your state scheme and the ration-card route at a CSC or hospital Ayushman desk"]
 ```
 
 1. Go to [beneficiary.nha.gov.in](https://beneficiary.nha.gov.in) or install the official **Ayushman** app from the NHA.

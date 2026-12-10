@@ -121,14 +121,14 @@ Nearly every central scheme now pays by DBT. The government's DBT Bharat portal 
 
 ```mermaid
 flowchart TD
-    A[Application approved by scheme authority] --> B[Payment file sent through PFMS]
-    B --> C{Pay by Aadhaar or by account number?}
-    C -- Aadhaar --> D[NPCI mapper finds the bank seeded to your Aadhaar]
-    C -- Account number --> E[Payment sent to the account in the application]
-    D --> F[Credit to your account]
+    A["Application approved by scheme authority"] --> B["Payment file sent through PFMS"]
+    B --> C{"Pay by Aadhaar or by account number?"}
+    C -- Aadhaar --> D["NPCI mapper finds the bank seeded to your Aadhaar"]
+    C -- Account number --> E["Payment sent to the account in the application"]
+    D --> F["Credit to your account"]
     E --> F
-    D -- No seeding or account inactive --> G[Payment fails]
-    G --> H[Fix seeding at your bank, then the scheme retries]
+    D -- No seeding or account inactive --> G["Payment fails"]
+    G --> H["Fix seeding at your bank, then the scheme retries"]
 ```
 
 ### How to check and fix Aadhaar seeding
