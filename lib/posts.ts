@@ -54,7 +54,8 @@ function mdxFiles(dir: string): string[] {
 export function countWords(body: string): number {
   const prose = body
     .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/<[A-Z][\s\S]*?\/>/g, ' ')
+    // A self-closing component may span lines, but must not run across another tag.
+    .replace(/<[A-Z][^<]*?\/>/g, ' ')
     .replace(/<\/?[A-Za-z][^>]*>/g, ' ')
     .replace(/[#>*_|`[\]()-]/g, ' ');
   return prose.split(/\s+/).filter((word) => /[\p{L}\p{N}]/u.test(word)).length;

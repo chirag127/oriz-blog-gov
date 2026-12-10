@@ -55,6 +55,12 @@ describe('posts', () => {
     ).toBe(3);
   });
 
+  it('keeps prose between a container component and a later self-closing one', () => {
+    expect(
+      countWords('<Callout type="info">One two</Callout> three <ToolLink app="a" tool="b" label="c" />'),
+    ).toBe(3);
+  });
+
   it('paginates and rejects out-of-range pages', () => {
     const slice = paginate([1, 2, 3, 4, 5], 2, 2);
     expect(slice.items).toEqual([3, 4]);
