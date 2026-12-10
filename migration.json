@@ -159,6 +159,18 @@
       "old_url_guess": null,
       "new_slug": "official-indian-government-portals-verified-directory",
       "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/home-family/inheritance/inheritance-and-succession/01-stridhan-inheritance-womens-property-rights.md",
+      "old_url_guess": "/home-family/inheritance/stridhan-inheritance-womens-property-rights/",
+      "new_slug": "wills-succession-certificate-legal-heir-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/home-family/inheritance/inheritance-and-succession/02-nri-demise-nomination-poa-power-of-attorney.md",
+      "old_url_guess": "/home-family/inheritance/nri-demise-nomination-poa-power-of-attorney/",
+      "new_slug": "wills-succession-certificate-legal-heir-india-guide",
+      "status": "merged"
     }
   ]
 }
