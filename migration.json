@@ -1,0 +1,164 @@
+{
+  "hub": "gov",
+  "generated": "2026-12-11",
+  "notes": "Every old item that belongs to the gov hub. Sources are read-only; nothing was deleted. old_url_guess for oriz-site library articles follows /<domain>/<category>/<id>/ from src/pages/[domain]/[category]/[slug].astro. personal-finance-encyclopedia legacy files are duplicate source copies with no known public URL.",
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/01-digital-arrest-scam-playbook.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/digital-arrest-scam-playbook/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/02-kyc-expiry-call-fraud.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/kyc-expiry-call-fraud/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/03-apk-file-whatsapp-forward-scam.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/apk-file-whatsapp-forward-scam/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/04-fake-customer-care-numbers-google-ads.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/fake-customer-care-numbers-google-ads/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/05-ponzi-anatomy-red-flags-india.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/ponzi-anatomy-red-flags-india/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/06-telegram-stock-tips-groups.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/telegram-stock-tips-groups/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/01-cash-salary-unrecorded-employment.md",
+      "old_url_guess": "/law-rights-fraud/financial-crime/cash-salary-unrecorded-employment/",
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/02-benami-property-act-prohibition.md",
+      "old_url_guess": "/law-rights-fraud/financial-crime/benami-property-act-prohibition/",
+      "new_slug": "benami-property-law-india-exceptions-penalties",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/03-hawala-deals-informal-fx.md",
+      "old_url_guess": "/law-rights-fraud/financial-crime/hawala-deals-informal-fx/",
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/04-round-tripping-shells-explained.md",
+      "old_url_guess": "/law-rights-fraud/financial-crime/round-tripping-shells-explained/",
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/05-gst-input-credit-fraud-patterns.md",
+      "old_url_guess": "/law-rights-fraud/financial-crime/gst-input-credit-fraud-patterns/",
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/06-mule-accounts-renting-your-bank-account.md",
+      "old_url_guess": "/law-rights-fraud/financial-crime/mule-accounts-renting-your-bank-account/",
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/civic-public-services/government-portals/official-portals/01-official-portals-bookmark-list.md",
+      "old_url_guess": "/civic-public-services/government-portals/official-portals-bookmark-list/",
+      "new_slug": "official-indian-government-portals-verified-directory",
+      "status": "migrated"
+    },
+
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/digital-arrest-scam-playbook.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/kyc-expiry-call-fraud.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/apk-file-whatsapp-forward-scam.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fake-customer-care-numbers-google-ads.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/ponzi-anatomy-red-flags-india.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/telegram-stock-tips-groups.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/cash-salary-unrecorded-employment.md",
+      "old_url_guess": null,
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/benami-property-act-prohibition.md",
+      "old_url_guess": null,
+      "new_slug": "benami-property-law-india-exceptions-penalties",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/hawala-deals-informal-fx.md",
+      "old_url_guess": null,
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/round-tripping-shells-explained.md",
+      "old_url_guess": null,
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/gst-input-credit-fraud-patterns.md",
+      "old_url_guess": null,
+      "new_slug": "financial-compliance-grey-zones-fema-gst-labour-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/mule-accounts-renting-your-bank-account.md",
+      "old_url_guess": null,
+      "new_slug": "cyber-fraud-scam-defence-1930-guide-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/official-portals-bookmark-list.md",
+      "old_url_guess": null,
+      "new_slug": "official-indian-government-portals-verified-directory",
+      "status": "merged"
+    }
+  ]
+}
