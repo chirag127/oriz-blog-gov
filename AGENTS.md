@@ -2,6 +2,14 @@
 
 The Government, law and NRI life hub, served at `oriz.in/blog/gov/`. Read `okf/index.md` first.
 
+## Where it lives
+
+- Repository `chirag127/oriz-blog-gov`, checked out as the submodule `hubs/oriz-blog-gov` of the blog
+  umbrella `chirag127/oriz-guides` (`guides/` in the top umbrella `chirag127/oriz`).
+- Shared blog assets (`/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy, new-hub
+  template) live in `oriz-guides`, not here. Commit and push here first, then bump the pointer there.
+- This repo has no relative paths outside itself. The kit comes from `vendor/` tarballs, not `../oriz-kit`.
+
 ## Stack
 
 - Next.js 16.5.1 App Router, `output: 'export'`, `trailingSlash: true`, `basePath: '/blog/gov'`.

@@ -31,6 +31,12 @@ generated:
   peeks a 256 px overlay without moving main; Escape closes it. Tooltips are Base UI in their own chunk.
   The hub has no AI features, so it vendors no `oz-ai` or `ai-settings` tarball.
 
+## Location (2026-12-11)
+
+- Submodule `hubs/oriz-blog-gov` of `chirag127/oriz-guides` (blog umbrella), itself `guides/` in `chirag127/oriz`.
+  Moved there from `repos/own/public/oriz-blog-gov`. The build uses no paths outside the repo; kit packages
+  are the `vendor/` tarballs, so the move needed no config change.
+
 ## Hosting
 
 - Assets-only Worker `oriz-blog-gov` (`wrangler.jsonc`): no main script, `run_worker_first` default off,
