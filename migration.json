@@ -171,6 +171,18 @@
       "old_url_guess": "/home-family/inheritance/nri-demise-nomination-poa-power-of-attorney/",
       "new_slug": "wills-succession-certificate-legal-heir-india-guide",
       "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/personal-finance/pf-wills-succession.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/pf-wills-succession/",
+      "new_slug": "wills-succession-certificate-legal-heir-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rera-registration-and-builder-obligations.mdx",
+      "old_url_guess": null,
+      "new_slug": "rera-complaint-builder-delay-refund-interest-guide-india",
+      "status": "merged"
     }
   ]
 }
