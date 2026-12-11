@@ -26,6 +26,10 @@ generated:
   paginated listings (`lib/routes.ts`). Only categories and subcategories with posts get pages.
 - Left sidebar: categories and subcategories with posts. Right sidebar (xl): on-page TOC from `fumadocs-core/toc`.
   Below xl: an in-content collapsible TOC.
+- Shell: `@chirag127/layout` 0.2.0 (kit HEAD 83c9487). The desktop sidebar collapses to a 56 px rail
+  (`collapsible` default true, choice kept in `localStorage` key `oriz:sidebar-collapsed`). Hover or keyboard focus
+  peeks a 256 px overlay without moving main; Escape closes it. Tooltips are Base UI in their own chunk.
+  The hub has no AI features, so it vendors no `oz-ai` or `ai-settings` tarball.
 
 ## Hosting
 
